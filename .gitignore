@@ -1,0 +1,11 @@
+# Build and test artefacts
+.venv-build/
+build/
+dist/
+__pycache__/
+*.pyc
+*.spec
+
+# Deployment-specific values (endpoint, mirror, company metadata).
+# Only the generic src/build_config.json is published.
+local/
